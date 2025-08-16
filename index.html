@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tosh Qaychi Qog‘oz</title>
+  <link rel="stylesheet" href="main.css" />
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">Tosh Qaychi Qog‘oz</h1>
+
+    <div class="battle">
+      <div class="player">
+        <p>O‘yinchi</p>
+        <div id="player-hand" class="hand">❔</div>
+      </div>
+      <p class="vs">v/s</p>
+      <div class="computer">
+        <p>Kompyuter</p>
+        <div id="computer-hand" class="hand">❔</div>
+      </div>
+    </div>
+
+    <p id="result" class="result">Tanlang: 👊 ✌️ 🖐️</p>
+
+    <div class="buttons">
+      <button onclick="play('rock')">👊</button>
+      <button onclick="play('scissors')">✌️</button>
+      <button onclick="play('paper')">🖐️</button>
+    </div>
+
+    <button onclick="resetGame()" class="play-again">🔁 Qayta o‘ynash</button>
+
+    <div class="scoreboard">
+      <p>Yutdi: <span id="won">0</span></p>
+      <p>Yutqazdi: <span id="lost">0</span></p>
+      <p>Durrang: <span id="draw">0</span></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
